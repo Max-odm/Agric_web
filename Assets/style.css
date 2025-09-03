@@ -1,0 +1,193 @@
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow-x: hidden;
+    }
+    
+    /* Navigation */
+    .navbar-brand {
+      font-size: 0.85rem;
+      line-height: 1.2;
+    }
+    
+    .navbar-brand img {
+      max-width: 60px;
+      margin-right: 8px;
+    }
+    
+    @media (min-width: 768px) {
+      .navbar-brand {
+        font-size: 1rem;
+      }
+      
+      .navbar-brand img {
+        max-width: 80px;
+      }
+    }
+    
+    /* Hero Section */
+    .hero-img {
+      max-width: 100%;
+      height: auto;
+    }
+    
+    @media (max-width: 767px) {
+      .hero-section .row {
+        flex-direction: column-reverse;
+      }
+      
+      .hero-section .col {
+        text-align: center;
+      }
+    }
+    
+    /* Services Section */
+    .services-section {
+      background-color: var(--primary-color);
+      padding: 3rem 0;
+    }
+    
+    .service-card {
+      background-color: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      height: 100%;
+      transition: transform 0.3s ease;
+    }
+    
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    
+    .service-card img {
+      max-width: 60px;
+      margin-bottom: 1rem;
+    }
+    
+    /* Products Section */
+    .products-img {
+      max-width: 100%;
+      height: auto;
+    }
+    
+    /* Programmes Section */
+    .programmes-section {
+      background-color: #5E7877;
+      padding: 3rem 0;
+    }
+    
+    /* Global Reach Section */
+    .global-img {
+      max-width: 100%;
+      height: auto;
+    }
+    
+    /* Contact Section */
+    .contact-info {
+      background-color: var(--primary-color);
+      border-radius: 20px;
+      padding: 2rem;
+      color: white;
+      height: 100%;
+    }
+    
+    .contact-info img {
+      width: 24px;
+      height: 24px;
+      margin-right: 10px;
+    }
+    
+    /* Form Styles */
+    .form-label {
+      color: var(--primary-dark);
+      font-weight: 500;
+    }
+    
+    /* Team Section */
+    .team-section {
+      background-color: var(--light-bg);
+      padding: 3rem 0;
+    }
+    
+    .staff-img {
+      border-radius: 12px;
+      width: 100%;
+      height: auto;
+    }
+    
+    /* Partners Section */
+    .partner-logos img {
+      max-width: 120px;
+      margin: 15px 25px;
+      height: auto;
+      filter: grayscale(100%);
+      opacity: 0.7;
+      transition: all 0.3s ease;
+    }
+    
+    .partner-logos img:hover {
+      filter: grayscale(0%);
+      opacity: 1;
+    }
+    
+    /* Footer */
+    footer {
+      background-color: var(--dark-bg);
+      padding-top: 3rem;
+      color: white;
+    }
+    
+    .footer-column h5 {
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    /* Utility Classes */
+    .btn-primary-custom {
+      background-color: var(--primary-color);
+      border: none;
+      color: white;
+      padding: 0.5rem 2rem;
+    }
+    
+    .btn-primary-custom:hover {
+      background-color: var(--primary-dark);
+    }
+    
+    .btn-outline-custom {
+      border: 1px solid var(--primary-dark);
+      color: var(--primary-dark);
+      padding: 0.5rem 2rem;
+    }
+    
+    .btn-outline-custom:hover {
+      background-color: var(--primary-dark);
+      color: white;
+    }
+    
+    .section-title {
+      color: var(--primary-dark);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+    
+    .text-teal {
+      color: var(--primary-dark);
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 576px) {
+      .service-card, .staff-col {
+        margin-bottom: 1.5rem;
+      }
+      
+      .partner-logos img {
+        max-width: 80px;
+        margin: 10px;
+      }
+      
+      .contact-info {
+        margin-bottom: 2rem;
+      }
+    }
